@@ -6,7 +6,8 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
-    companyName: '触媒コンポーネンツ',
+    restocking: '補充発注',
+    companyName: 'MPKコンポーネンツ',
     subtitle: '在庫管理システム'
   },
 
@@ -105,6 +106,8 @@ export default {
   orders: {
     title: '注文',
     description: '顧客注文の表示と管理',
+    submittedOrders: '提出済み注文',
+    noSubmittedOrders: '提出済みの補充注文はまだありません',
     allOrders: 'すべての注文',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
@@ -125,7 +128,8 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      leadTime: 'リードタイム(日)'
     }
   },
 
@@ -204,9 +208,41 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '提出済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '需要予測に基づき、予算内で補充購入を計画します',
+    budget: '予算',
+    budgetLabel: '補充予算',
+    recommendedSpend: '推奨支出額',
+    remainingBudget: '残り予算',
+    leadTime: 'リードタイム',
+    days: '{count}日',
+    recommendations: '推奨品目',
+    noRecommendations: 'この予算で推奨できる品目はありません',
+    placeOrder: '発注する',
+    submitting: '送信中...',
+    orderPlaced: '注文 {orderNumber} を発注しました。リードタイム: {days}日',
+    viewOrders: '注文を表示',
+    orderFailed: '発注に失敗しました',
+    loadFailed: '推奨品目の読み込みに失敗しました',
+    table: {
+      sku: 'SKU',
+      name: '名称',
+      category: 'カテゴリ',
+      currentDemand: '現在の需要',
+      forecastedDemand: '予測需要',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    }
   },
 
   // Trends
@@ -302,6 +338,12 @@ export default {
     dueDate: '期限',
     addTask: 'タスクを追加',
     noTasks: 'タスクがありません。上記からタスクを追加してください！'
+  },
+
+  // Theme
+  theme: {
+    toggleToDark: 'ダークモードに切り替え',
+    toggleToLight: 'ライトモードに切り替え'
   },
 
   // Language
